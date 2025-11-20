@@ -9,7 +9,7 @@ Este projeto é um estudo prático sobre como realizar entradas de dados (input)
 - Salvar os dados em um arquivo `.json`
 
 ## 📂 Arquivos
-- `questionario.js`: script principal que realiza o questionário e salva as respostas
+- `questionarioV3.js`: script principal que realiza o questionário e salva as respostas
 - `respostas.json`: arquivo gerado com os dados do usuário
 - `README.md`: documentação do projeto
 
@@ -18,7 +18,7 @@ Este projeto é um estudo prático sobre como realizar entradas de dados (input)
 2. Clone o repositório
 3. Execute o script no terminal:
    ```bash
-   node questionario.js
+   node questionarioV3.js
 
 ## 🧪 Exemplo de uso
 Qual é o seu nome? Gertrudes
